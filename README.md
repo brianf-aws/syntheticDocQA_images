@@ -73,7 +73,7 @@ As the queries (and answers) are generated using a Vison Language Model, human a
 
 ```python
 from datasets import load_dataset
-ds=load_dataset("vidore/syntheticDocQA_artificial_intelligence_test", split = 'test')
+ds = load_dataset("vidore/syntheticDocQA_artificial_intelligence_test", split="test")
 ```
 
 ### Dataset Structure
