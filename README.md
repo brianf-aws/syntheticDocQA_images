@@ -30,8 +30,8 @@ configs:
     path: data/test-*
 license: mit
 task_categories:
-- visual-question-answering
-- question-answering
+- document-question-answering
+- visual-document-retrieval
 language:
 - en
 tags:
